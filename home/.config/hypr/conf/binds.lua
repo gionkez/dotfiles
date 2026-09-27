@@ -20,6 +20,8 @@ hl.bind('SUPER + W', function()
     hl.plugin.hyprexpo.expo('toggle')
 end)
 
+hl.bind('SUPER + SHIFT + S', hl.dsp.layout('togglesplit'))
+
 hl.bind('SUPER + SHIFT + C', hl.dsp.window.center({ action = 'toggle' }))
 
 hl.bind('SUPER + SHIFT + left', hl.dsp.window.move({ direction = 'left' }))

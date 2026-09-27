@@ -19,6 +19,11 @@ hl.config({
 		modal_parent_blocking = true,
 		locale = 'it'
 	},
+	dwindle = {
+		force_split = 2,
+		preserve_split = true,
+		default_split_ratio = 1.1
+	},
 	decoration = {
 		rounding = 5,
 		rounding_power = 4,
