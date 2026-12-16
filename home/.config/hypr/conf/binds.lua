@@ -29,6 +29,11 @@ hl.bind('SUPER + SHIFT + down', hl.dsp.window.move({ direction = 'down' }))
 hl.bind('SUPER + SHIFT + up', hl.dsp.window.move({ direction = 'up' }))
 hl.bind('SUPER + SHIFT + right', hl.dsp.window.move({ direction = 'right' }))
 
+hl.bind('SUPER + CTRL + SHIFT + left',  hl.dsp.window.move({ x = -50, y = 0, relative = true }), { repeating = true })
+hl.bind('SUPER + CTRL + SHIFT + down',  hl.dsp.window.move({ x = 0,   y = 50, relative = true }), { repeating = true })
+hl.bind('SUPER + CTRL + SHIFT + up',    hl.dsp.window.move({ x = 0,   y = -50, relative = true }), { repeating = true })
+hl.bind('SUPER + CTRL + SHIFT + right', hl.dsp.window.move({ x = 50,  y = 0, relative = true }), { repeating = true })
+
 hl.bind('SUPER + ALT + left', hl.dsp.window.swap({ direction = 'left' }))
 hl.bind('SUPER + ALT + down', hl.dsp.window.swap({ direction = 'down' }))
 hl.bind('SUPER + ALT + up', hl.dsp.window.swap({ direction = 'up' }))
