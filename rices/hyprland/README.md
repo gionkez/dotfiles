@@ -18,6 +18,7 @@ required packages:
 + slurp
 + ttf-iosevka-nerd
 + waybar
++ wf-recorder
 + wl-clipboard
 
 color palette:
